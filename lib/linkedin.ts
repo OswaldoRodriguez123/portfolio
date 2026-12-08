@@ -246,7 +246,7 @@ export function periodFromDates(
   return { start: yearFrom(startedOn ?? ""), end: yearFrom(finishedOn ?? "") };
 }
 
-/** `2023 — Present` as written in `content/work.ts`. */
+/** A period column from `content/work.ts`, e.g. `Aug 2023 — Nov 2026`. */
 export function parsePeriod(period: string): Period {
   const [start = "", end = ""] = period.split(/[—–]/);
 

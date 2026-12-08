@@ -4,10 +4,10 @@ import type { WorkEntry } from "@/content/types";
  * Work history, most recent first. Companies, titles, dates and locations
  * follow the public LinkedIn profile.
  *
- * The current job: employed by Paretisa, working for its client Zumba. The
- * repositories are private, so that entry stays at public-profile level: role,
- * dates, overall stack and public products, with no internal architecture or
- * client infrastructure.
+ * The most recent job: employed by Paretisa, working for its client Zumba
+ * (Aug 2023 — Nov 2026). The repositories are private, so that entry stays at
+ * public-profile level: role, dates, overall stack and public products, with no
+ * internal architecture or client infrastructure.
  *
  * Older roles carry a one-line summary only. Easy Dance and BIGWISE have no
  * summary or highlights on purpose: nothing approved exists for them, and this
@@ -18,11 +18,11 @@ export const work: WorkEntry[] = [
     company: "Paretisa",
     client: "Zumba",
     role: "Software Engineer Consultant",
-    period: "2023 — Present",
+    period: "Aug 2023 — Nov 2026",
     location: "Remote",
     summary: {
-      en: "Software engineer consulting for Zumba through Paretisa since 2023: full-stack work on Zumba's web products and the AI features on top of them, with TypeScript, PHP, React and serverless services on AWS.",
-      es: "Ingeniero de software consultando para Zumba a través de Paretisa desde 2023: trabajo full stack en los productos web de Zumba y en las funciones de IA que van encima, con TypeScript, PHP, React y servicios serverless en AWS.",
+      en: "Software engineer consulting for Zumba through Paretisa from 2023 to 2026: full-stack work on Zumba's web products and the AI features on top of them, with TypeScript, PHP, React and serverless services on AWS.",
+      es: "Ingeniero de software consultando para Zumba a través de Paretisa de 2023 a 2026: trabajo full stack en los productos web de Zumba y en las funciones de IA que van encima, con TypeScript, PHP, React y servicios serverless en AWS.",
     },
     highlights: {
       en: [
@@ -39,7 +39,7 @@ export const work: WorkEntry[] = [
   },
   {
     company: "Continuum HQ",
-    role: "Semi Senior Financial Software Engineer",
+    role: "Semi Senior Software Engineer",
     period: "Sep 2021 — Aug 2023",
     location: "Santiago, Chile",
     summary: {

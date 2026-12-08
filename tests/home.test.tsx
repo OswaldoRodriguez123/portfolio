@@ -11,7 +11,7 @@ describe("HomeContent", () => {
     expect(h1).toHaveTextContent("AI and full-stack engineer");
     expect(h1).not.toHaveTextContent("Oswaldo");
     expect(screen.getByText(/TypeScript, PHP, AWS, React and LLM services/)).toBeInTheDocument();
-    expect(screen.getByText(/Since 2023 I build AI products for Zumba through Paretisa/)).toBeInTheDocument();
+    expect(screen.getByText(/From 2023 to 2026 I built products for Zumba through Paretisa/)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /see the work/i })).toBeInTheDocument();
   });
 
@@ -21,7 +21,7 @@ describe("HomeContent", () => {
     expect(h1).toHaveTextContent("Ingeniero de IA y full-stack");
     expect(h1).not.toHaveTextContent("Oswaldo");
     expect(screen.getByText(/TypeScript, PHP, AWS, React y servicios con LLM/)).toBeInTheDocument();
-    expect(screen.getByText(/Desde 2023 construyo productos con IA para Zumba a través de Paretisa/)).toBeInTheDocument();
+    expect(screen.getByText(/De 2023 a 2026 construí productos para Zumba a través de Paretisa/)).toBeInTheDocument();
   });
 
   it("muestra tres proyectos destacados", () => {

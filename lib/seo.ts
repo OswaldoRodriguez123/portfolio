@@ -13,7 +13,7 @@ export const siteUrl = (
 export const siteTitle = `${site.name} — AI and Full-stack Engineer`;
 
 export const siteDescription =
-  "AI and full-stack engineer in Santiago, Chile. Ten years building production web systems and applied AI: TypeScript, PHP, AWS, React and LLM services, with Zumba as a client since 2023.";
+  "AI and full-stack engineer in Santiago, Chile. Eleven years building production web systems, and applied AI since 2025: TypeScript, PHP, AWS, React and LLM services, with Zumba as a client from 2023 to 2026.";
 
 const STATIC_ROUTES = ["", "/projects"] as const;
 
@@ -48,10 +48,6 @@ export function personJsonLd() {
     jobTitle: "AI and Full-stack Engineer",
     url: siteUrl,
     sameAs: [site.github, site.linkedin],
-    worksFor: {
-      "@type": "Organization",
-      name: "Paretisa",
-    },
     knowsAbout: [
       "TypeScript",
       "PHP",

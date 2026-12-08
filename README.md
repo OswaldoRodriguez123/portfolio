@@ -14,7 +14,7 @@ Live: https://oswaldorodriguez.is-a.dev
 
 ## Requirements
 
-- Node.js 20 or newer (see `.nvmrc`)
+- Node.js 24 (see `.nvmrc`; `package.json` requires 22.14 or newer)
 
 ## Getting started
 

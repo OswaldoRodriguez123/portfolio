@@ -10,9 +10,9 @@ import {
 } from "@/lib/seo";
 
 const EN_DESCRIPTION =
-  "AI and full-stack engineer in Santiago, Chile. Ten years building production web systems and applied AI: TypeScript, PHP, AWS, React and LLM services, with Zumba as a client since 2023.";
+  "AI and full-stack engineer in Santiago, Chile. Eleven years building production web systems, and applied AI since 2025: TypeScript, PHP, AWS, React and LLM services, with Zumba as a client from 2023 to 2026.";
 const ES_DESCRIPTION =
-  "Ingeniero de IA y full-stack en Santiago de Chile. Diez años construyendo sistemas web en producción e IA aplicada: TypeScript, PHP, AWS, React y servicios con LLM, con Zumba como cliente desde 2023.";
+  "Ingeniero de IA y full-stack en Santiago de Chile. Once años construyendo sistemas web en producción y, desde 2025, IA aplicada: TypeScript, PHP, AWS, React y servicios con LLM, con Zumba como cliente entre 2023 y 2026.";
 
 describe("seo", () => {
   it("el dominio por defecto es el de producción", () => {
@@ -31,12 +31,12 @@ describe("seo", () => {
     expect(ld.sameAs).toContain("https://github.com/OswaldoRodriguez123");
   });
 
-  it("el JSON-LD nombra al empleador y el stack", () => {
+  it("el JSON-LD no afirma un empleo actual y lista el stack", () => {
     const ld = personJsonLd() as {
-      worksFor: { "@type": string; name: string };
+      worksFor?: unknown;
       knowsAbout: string[];
     };
-    expect(ld.worksFor).toEqual({ "@type": "Organization", name: "Paretisa" });
+    expect(ld.worksFor).toBeUndefined();
     for (const skill of ["TypeScript", "PHP", "AWS", "LLM"]) {
       expect(ld.knowsAbout).toContain(skill);
     }

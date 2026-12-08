@@ -12,7 +12,7 @@ describe("WorkList", () => {
     ).toBeInTheDocument();
     expect(screen.getByText("Paretisa")).toBeInTheDocument();
     expect(screen.getByText("Client: Zumba")).toBeInTheDocument();
-    expect(screen.getByText("2023 — Present")).toBeInTheDocument();
+    expect(screen.getByText("Aug 2023 — Nov 2026")).toBeInTheDocument();
   });
 
   it("lista las seis etapas de la trayectoria", () => {

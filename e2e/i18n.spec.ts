@@ -17,5 +17,5 @@ test("/es muestra el copy en español", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     /Ingeniero de IA/i,
   );
-  await expect(page.getByText(/construyo productos con IA/i)).toBeVisible();
+  await expect(page.getByText(/construí productos para Zumba/i)).toBeVisible();
 });
