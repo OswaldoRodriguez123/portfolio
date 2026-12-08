@@ -10,9 +10,9 @@ import {
 } from "@/lib/seo";
 
 const EN_DESCRIPTION =
-  "AI and full-stack engineer in Santiago, Chile. Eleven years building production web systems and applied AI: TypeScript, PHP, AWS, React and LLM services, with Zumba as a client from 2023 to 2026.";
+  "AI and full-stack engineer in Santiago, Chile. Eleven years building production web systems, and applied AI since 2025: TypeScript, PHP, AWS, React and LLM services, with Zumba as a client from 2023 to 2026.";
 const ES_DESCRIPTION =
-  "Ingeniero de IA y full-stack en Santiago de Chile. Once años construyendo sistemas web en producción e IA aplicada: TypeScript, PHP, AWS, React y servicios con LLM, con Zumba como cliente entre 2023 y 2026.";
+  "Ingeniero de IA y full-stack en Santiago de Chile. Once años construyendo sistemas web en producción y, desde 2025, IA aplicada: TypeScript, PHP, AWS, React y servicios con LLM, con Zumba como cliente entre 2023 y 2026.";
 
 describe("seo", () => {
   it("el dominio por defecto es el de producción", () => {
