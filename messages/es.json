@@ -16,14 +16,14 @@
     "heroRole": "Ingeniero de IA y full-stack",
     "heroBody": "Construyo sistemas en producción de punta a punta: el modelo de datos, la API, la infraestructura y la interfaz.",
     "heroStack": "TypeScript, PHP, AWS, React y servicios con LLM.",
-    "heroNow": "Desde 2023 construyo productos con IA para Zumba a través de Paretisa.",
+    "heroNow": "De 2023 a 2026 construí productos para Zumba a través de Paretisa: primero full stack y, desde 2025, funciones de IA.",
     "heroCtaWork": "Ver el trabajo",
     "viewAllProjects": "Ver todos los proyectos",
     "email": "Escríbeme",
     "projectsTitle": "Trabajo seleccionado",
     "aboutTitle": "Sobre mí",
-    "aboutP1": "Ingeniero full-stack e IA en Santiago de Chile, con más de 10 años de experiencia. Trabajo de punta a punta: diseño del esquema y autenticación, APIs, infraestructura serverless en AWS y las interfaces en React que van encima. Desde 2023 consulto para Zumba a través de Paretisa, construyendo productos con IA.",
-    "aboutP2": "Antes pasé una década en software financiero y de salud, trabajando con equipos de producto, UX y QA y formando a desarrolladores junior. He entregado para un cliente real (una consulta de psicología en producción), he construido mis propios productos (un directorio de escuelas de baile con un pipeline de datos con aprobación humana) y he abierto herramientas para mis flujos de trabajo, como un CLI para triar el correo basura. Este portafolio es el índice de ese trabajo.",
+    "aboutP1": "Ingeniero full-stack e IA en Santiago de Chile, con 11 años de experiencia. Trabajo de punta a punta: diseño del esquema y autenticación, APIs, infraestructura serverless en AWS y las interfaces en React que van encima. De 2023 a 2026 consulté para Zumba a través de Paretisa, construyendo productos full stack y, desde 2025, funciones de IA.",
+    "aboutP2": "Antes pasé ocho años construyendo software para otras empresas: sistemas de salud, herramientas internas y plataformas de gestión, trabajando con equipos de producto, UX y QA y formando a desarrolladores junior. He entregado para un cliente real (una consulta de psicología en producción), he construido mis propios productos (un directorio de escuelas de baile con un pipeline de datos con aprobación humana) y he abierto herramientas para mis flujos de trabajo, como un CLI para triar el correo basura. Este portafolio es el índice de ese trabajo.",
     "workTitle": "Experiencia",
     "stackTitle": "Stack",
     "stackLanguages": "Lenguajes",
@@ -65,7 +65,7 @@
   },
   "meta": {
     "title": "Oswaldo Rodríguez — Ingeniero de IA y Full-stack",
-    "description": "Ingeniero de IA y full-stack en Santiago de Chile. Diez años construyendo sistemas web en producción e IA aplicada: TypeScript, PHP, AWS, React y servicios con LLM, con Zumba como cliente desde 2023."
+    "description": "Ingeniero de IA y full-stack en Santiago de Chile. Once años construyendo sistemas web en producción e IA aplicada: TypeScript, PHP, AWS, React y servicios con LLM, con Zumba como cliente entre 2023 y 2026."
   },
   "a11y": {
     "opensInNewTab": "Abre en una pestaña nueva"

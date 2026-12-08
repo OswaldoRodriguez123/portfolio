@@ -68,7 +68,7 @@ describe("content", () => {
       role: "Software Engineer Consultant",
     });
     expect(entries.map((entry) => entry.role)).toContain(
-      "Semi Senior Financial Software Engineer",
+      "Semi Senior Software Engineer",
     );
     expect(entries.at(-1)).toMatchObject({
       company: "BIGWISE",
